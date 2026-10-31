@@ -1,0 +1,41 @@
+<p align="center"><img src="images/icon.png" width="110" alt="Unia"></p>
+
+# Unia — Commercial Client Wiki
+
+**English** | [中文](首页.md)
+
+Unia is a runtime-injection client for **osu!lazer**. It installs as a user ruleset, so **no game
+file is modified** and realtime online features (spectator, multiplayer, notifications, score
+submission) keep working.
+
+| | |
+| --- | --- |
+| Game version | osu!lazer **2026.1005.0** |
+| System | Windows 10 / 11, 64-bit |
+| You need | the installer and your licence key (`UNIA1.…`) |
+| Help | [Troubleshooting](Troubleshooting.md) · [FAQ](FAQ.md) |
+
+## Quick start
+
+1. Close osu!.
+2. Run **UniaCommercialInstaller.exe** and press **Install**.
+3. Start osu!, paste your key into the activation window and press **Activate**.
+
+Unia is active immediately — no restart. Your licence and expiry appear at the top of
+**Settings → Unia**.
+
+![Installer with the Install button highlighted](images/installer.png)
+
+## Pages
+
+| Page | What is in it |
+| --- | --- |
+| [Installation](Installation.md) | Installer, manual install, updating, uninstall |
+| [Activation and licence](Activation.md) | First launch, where the key is stored, expiry, renewal |
+| [Features](Features.md) | What every option does, and what is not included |
+| [Troubleshooting](Troubleshooting.md) | Every error message and its fix |
+| [FAQ](FAQ.md) | Bans, refunds, machine binding, game updates |
+| [中文](首页.md) | 中文版 Wiki |
+
+> Unia is not affiliated with, endorsed by, or supported by ppy Pty Ltd or the osu! project.
+> Using it is likely to breach the osu! Terms of Service — see the [FAQ](FAQ.md#can-i-get-banned).
