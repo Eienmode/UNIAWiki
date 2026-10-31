@@ -5,20 +5,7 @@
 ## Can I get banned?
 
 Yes. Using Unia is likely to breach the osu! Terms of Service, and accounts can be restricted or
-banned, with scores removed. That risk is yours. The client does not claim to be undetectable and
-no refund is given for bans.
-
-## Is Unia undetectable?
-
-No. No client-side tool is. Unia's timing model is built to look human (spread, per-map bias,
-clicks inside the circle), but replays and statistics can still reveal patterns, and the game can
-change at any time.
-
-## Does it modify osu! files?
-
-No. It installs as a **user ruleset** (`osu.Game.Rulesets.Unia.dll` + `0Harmony.dll` in the
-`rulesets` folder) and patches the running game in memory. The game's own files stay untouched, so
-the realtime online features keep working.
+banned, with scores removed. That risk is yours, and there is no refund for bans.
 
 ## Will my scores submit?
 
