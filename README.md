@@ -2,7 +2,9 @@
 
 # Unia — Commercial Client Wiki
 
-**English** | [中文](首页.md)
+**English** | [中文](https://github.com/Eienmode/UNIAWiki/wiki/%E9%A6%96%E9%A1%B5)
+
+**Read the wiki:** https://github.com/Eienmode/UNIAWiki/wiki
 
 Buyer documentation for the **Unia** osu!lazer client: installation, activation, every setting, and
 what to do when something goes wrong. Every page exists in English and Chinese, with annotated
@@ -32,12 +34,12 @@ Unia is active immediately — no restart. Your licence and expiry appear at the
 
 | Page | What is in it |
 | --- | --- |
-| [Installation](Installation.md) | Installer, manual install, updating, uninstall |
-| [Activation and licence](Activation.md) | First launch, key storage, machine binding, expiry, renewal |
-| [Features](Features.md) | What every option does, and what is not included |
-| [Troubleshooting](Troubleshooting.md) | Every error message and its fix |
-| [FAQ](FAQ.md) | Bans, refunds, machine binding, game updates |
-| [中文](首页.md) | 中文版 Wiki |
+| [Installation](https://github.com/Eienmode/UNIAWiki/wiki/Installation) | Installer, manual install, updating, uninstall |
+| [Activation and licence](https://github.com/Eienmode/UNIAWiki/wiki/Activation) | First launch, key storage, machine binding, expiry, renewal |
+| [Features](https://github.com/Eienmode/UNIAWiki/wiki/Features) | What every option does, and what is not included |
+| [Troubleshooting](https://github.com/Eienmode/UNIAWiki/wiki/Troubleshooting) | Every error message and its fix |
+| [FAQ](https://github.com/Eienmode/UNIAWiki/wiki/FAQ) | Bans, refunds, machine binding, game updates |
+| [中文](https://github.com/Eienmode/UNIAWiki/wiki/%E9%A6%96%E9%A1%B5) | 中文版 Wiki |
 
 > Unia is not affiliated with, endorsed by, or supported by ppy Pty Ltd or the osu! project.
 > Using it is likely to breach the osu! Terms of Service — see the [FAQ](FAQ.md#can-i-get-banned).
