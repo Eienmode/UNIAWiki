@@ -65,9 +65,14 @@ RPXFull.exe --game "C:\path\to\osu!.exe"
 
 ## 卸载
 
-1. 关闭 osu!。
-2. 删除 `%LOCALAPPDATA%\RPX Full`。
-3. 删除不再使用的其它 Unia 客户端。
+1. 关闭 osu! 和 RPX Full。
+2. 运行 RPX Full 文件夹里的 `RPXUninstaller.exe`。
+3. 选择：
+   - **仅删除程序文件** —— 删除 `RPXFull.exe` 和解压出的运行文件；保留设置、授权和游戏路径。
+   - **完全卸载** —— 同时删除授权、设置、游戏路径和日志。此操作无法撤销。
+4. 如果没有卸载器，删除 `RPXFull.exe` 和 `%LOCALAPPDATA%\RPX Full`。
+
+卸载器不会删除 osu! 或其它 Unia 客户端。
 
 ## 下一步
 
