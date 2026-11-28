@@ -2,8 +2,12 @@
 
 **English** | [中文](功能.md)
 
-Everything is configured in **Settings → Unia**. The section starts with your licence line and the
-renew button; the rest are the gameplay options.
+Everything is configured in **Settings → RPX Unia!osu**. The section starts with your licence line
+and the renew button; the rest are the gameplay options.
+
+![RPX Unia!osu settings](images/rpx-features-top.png)
+
+The screenshots show the current RPX build; the key line is redacted.
 
 ## Gameplay
 
@@ -14,17 +18,18 @@ renew button; the rest are the gameplay options.
 | **Save me max teleport (px)** | Maximum distance Save Me may move the cursor. | Default 30 px. Raise it (e.g., 1000) for more rescues. |
 | **Human hit timing** | Adds a realistic timing error to every press instead of hitting exactly on time. | Recomputed per map and per pattern, so the unstable rate looks human. |
 | **Hit timing spread (ms)** | Size of that timing error (osu! UR ≈ 10 × this value). | Default 17. Lower = tighter UR; higher = looser and more “human”. |
-| **Only click inside the circle** | Waits until the cursor is inside the circle before clicking. | Prevents clicks on the edge, which look unnatural in replays. |
-| **Click distance from edge (px)** | How far inside the circle the cursor must be. | Default 8. |
+| **Replay click inset (px)** | How far inside the circle the cursor must be before the click is pressed. | Default 8. Higher values avoid edge clicks that look unnatural in replays. |
 
 ## Modifiers
+
+![RPX modifier settings](images/rpx-features-modifiers.png)
 
 | option | what it does |
 | --- | --- |
 | **Un-mod (remove both)** | Removes Hidden and Flashlight from the playfield only. The score and leaderboard still count them. |
 | **Remove Flashlight (FL/BL)** | The same, for Flashlight only. |
 | **Remove Hidden (HD/TC)** | The same, for Hidden only. |
-| **Speed hack / Speed multiplier** | Optional speed multiplier applied as a mod. |
+| **Timewarp (speed hack) / Timewarp value** | Optional speed multiplier applied as a mod. |
 | **Approach rate mod / Approach rate** | Optional fixed approach rate applied as a mod. |
 
 Un-mod only changes what you see while playing; the score still counts Hidden and Flashlight
