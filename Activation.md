@@ -25,7 +25,7 @@ share it — anyone with the file can use it until it expires.
 
 ## Machine ID and bound keys
 
-The window shows **Machine id**. A key sold as “machine-bound” only works on the PC whose ID is in
+The window shows **Machine id**. Press **Copy machine id** to copy it to the clipboard. A key sold as “machine-bound” only works on the PC whose ID is in
 the key. If you buy a bound key, send that ID to the seller.
 
 The ID is derived from your Windows installation; reinstalling Windows or replacing major hardware

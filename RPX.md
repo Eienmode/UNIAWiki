@@ -19,7 +19,7 @@ Current target: **osu!lazer 2026.1117.0**, Windows 10/11 x64.
 2. If `osu!.exe` is not in a standard location, select it once. The launcher finds the normal
    auto-updating install first:
    `%LOCALAPPDATA%\osulazer\current\osu!.exe`.
-3. Enter your key in the activation window. The window shows this PC's machine id.
+3. Enter your key in the activation window. The window shows this PC's machine id; use **Copy machine id** if you need to send it to the seller.
 4. Close osu! and run `RPXFull.exe` again.
 
 ![RPX activation window](images/rpx-activation.png)

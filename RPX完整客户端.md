@@ -17,7 +17,7 @@
 1. 运行 `RPXFull.exe`。
 2. 如果 `osu!.exe` 不在标准位置，选择一次。启动器会优先查找正常的自动更新安装：
    `%LOCALAPPDATA%\osulazer\current\osu!.exe`。
-3. 在激活窗口输入授权码。窗口会显示本机的 machine id。
+3. 在激活窗口输入授权码。窗口会显示本机的 machine id；需要发给卖家时点 **Copy machine id**。
 4. 关闭 osu!，再次运行 `RPXFull.exe`。
 
 ![RPX 激活窗口](images/rpx-activation.png)
