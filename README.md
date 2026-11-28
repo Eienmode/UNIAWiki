@@ -21,7 +21,8 @@ updates and troubleshooting. Every page exists in English and Chinese.
 2. Run `RPXFull.exe`, or run the RPX installer and press **Install**.
 3. Start osu! and enter your key.
 
-Your licence and expiry appear at the top of **Settings → Unia**.
+Your licence and expiry appear at the top of **Settings → Unia**. For the full first-run flow, see
+the [activation tutorial](https://github.com/Eienmode/UNIAWiki/wiki/Tutorial).
 
 ## Pages
 
@@ -30,6 +31,7 @@ Your licence and expiry appear at the top of **Settings → Unia**.
 | [Installation](https://github.com/Eienmode/UNIAWiki/wiki/Installation) | RPX installer, RPX Full, updating, uninstall |
 | [RPX Full](https://github.com/Eienmode/UNIAWiki/wiki/RPX) | One-file client, activation, updates |
 | [Activation and licence](https://github.com/Eienmode/UNIAWiki/wiki/Activation) | First launch, key storage, machine binding, expiry, renewal |
+| [Activation tutorial](https://github.com/Eienmode/UNIAWiki/wiki/Tutorial) | Copy machine ID, enter key, open RPX Unia!osu (GIF) |
 | [Features](https://github.com/Eienmode/UNIAWiki/wiki/Features) | What every option does |
 | [Troubleshooting](https://github.com/Eienmode/UNIAWiki/wiki/Troubleshooting) | Every error message and its fix |
 | [FAQ](https://github.com/Eienmode/UNIAWiki/wiki/FAQ) | Bans, refunds, machine binding, game updates |

@@ -24,6 +24,8 @@ Current target: **osu!lazer 2026.1117.0**, Windows 10/11 x64.
 
 ![RPX activation window](images/rpx-activation.png)
 
+A captioned GIF of this flow is in the [activation tutorial](Tutorial).
+
 The selected path is saved in:
 
 ```text
@@ -77,4 +79,4 @@ run. Choose **More info → Run anyway**. A trusted code-signing certificate rem
 
 ## Next step
 
-→ [Troubleshooting](Troubleshooting.md) · [FAQ](FAQ.md)
+→ [Activation tutorial](Tutorial.md) · [Troubleshooting](Troubleshooting.md) · [FAQ](FAQ.md)
