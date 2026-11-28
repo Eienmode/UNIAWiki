@@ -75,14 +75,15 @@ run. Choose **More info → Run anyway**. A trusted code-signing certificate rem
 
 1. Close osu! and RPX Full.
 2. Run `RPXUninstaller.exe` from the RPX Full folder.
-3. Choose one:
-   - **Remove program files only** — deletes `RPXFull.exe` and the extracted runtime; keeps
-     settings, licence, and game path.
-   - **Full uninstall** — also deletes the saved licence, settings, game path, and logs. This
-     cannot be undone.
-4. If the uninstaller is not present, delete `RPXFull.exe` and `%LOCALAPPDATA%\RPX Full`.
+3. The uninstaller lists the old Unia/RPX files it found on this PC.
+4. Choose one:
+   - **Remove program files only** — removes `RPXFull.exe`, its extracted runtime, and the old
+     Unia/RPX program files. Settings and licences are kept.
+   - **Full uninstall** — also removes RPX Full settings, the saved licence, logs, and the detected
+     old clients' settings and licences. This cannot be undone.
+5. If the uninstaller is not present, delete `RPXFull.exe` and `%LOCALAPPDATA%\RPX Full`.
 
-The uninstaller does not remove osu! or other Unia clients.
+The uninstaller does not modify osu! itself.
 
 ## Next step
 
